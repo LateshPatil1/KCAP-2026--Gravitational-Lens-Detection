@@ -29,7 +29,8 @@ For einstein ring = 3 arcsec Prediction will be incorrect because we have traine
 ### 1.2 Effect of Changing Lens Parameters
 
 The noise-free images show how changing individual parameters affects the appearance of a gravitational lens.
-![Effect of changing lens parameters](plots/parameter_effects.png)
+
+<img width="992" height="757" alt="parameter_effects" src="https://github.com/user-attachments/assets/0367805c-74d4-40fa-aa1e-b43d668fe6a1" />
 
 - **Einstein radius (\(\theta_E\)):** Changing it changes the radius of the Einstein ring.
 - **Ellipticity (\(e_1\)):** Changing it introduces distortions in the shape of the ring.
@@ -65,11 +66,12 @@ The network predicts only the Einstein radius, \(\theta_E\).
 
 ### Training and Validation Loss
 
-![Training and validation loss of my CNN](plots/custom_cnn_loss.png)
+
+<img width="667" height="485" alt="custom_cnn_loss" src="https://github.com/user-attachments/assets/e29de751-de55-4c5e-a960-ae33ee93bab8" />
 
 ### Predicted versus True Einstein Radius
 
-![Predicted versus true Einstein radius](plots/custom_cnn_predictions.png)
+<img width="672" height="517" alt="custom_cnn_predictions" src="https://github.com/user-attachments/assets/571fac35-d812-4137-84d0-a8be4f4e2b1d" />
 
 The RMS error on the test set was **0.0606 arcsec**, compared with **0.4057 arcsec** when always predicting the training-set mean.
  Most predictions lie close to the diagonal reference line, indicating good agreement between predicted and true Einstein radii. The network performs considerably better than the mean-prediction baseline. Some scatter is still present, particularly towards larger Einstein radii.
@@ -82,11 +84,12 @@ The RMS error on the test set was **0.0606 arcsec**, compared with **0.4057 arcs
 
 ### Training and Validation Loss
 
-![Training and validation loss of the reference ResNet](plots/resnet_loss.png)
+)
+<img width="710" height="480" alt="resnet_loss" src="https://github.com/user-attachments/assets/38a4edb9-a516-46c1-bc7e-0135bd367c3e" />
 
 ### Predicted versus True Parameters
 
-![Predicted versus true values for all seven parameters](plots/resnet_predictions.png)
+<img width="1736" height="232" alt="resnet_predictions" src="https://github.com/user-attachments/assets/bf539b38-39dd-4fd8-9833-30f1a48112d9" />
 
 ### Test Set RMS Errors
 
@@ -110,8 +113,7 @@ The Einstein radius has the lowest error ratio (0.125), indicating the best rela
 
 The reference ResNet was used to investigate how the prediction error in the Einstein radius varies with source brightness, the true Einstein radius and the distance between the source and lens centres.
 
-
-![Einstein radius prediction error against source brightness, true Einstein radius and source-lens distance](plots/error_analysis.png)
+<img width="1736" height="232" alt="resnet_predictions" src="https://github.com/user-attachments/assets/54136437-1685-44eb-a1e8-b0bfa454dc5f" />
 
 These plots help examine whether the prediction error is related to the brightness of the source, the size of the Einstein radius or the source's position relative to the lens centre.
 
@@ -119,7 +121,7 @@ These plots help examine whether the prediction error is related to the brightne
 
 The 12 test images with the largest errors in the Einstein radius were selected and displayed along with their true and predicted Einstein radii.
 
-![12 test images with the largest Einstein radius prediction errors](plots/largest_errors.png)
+<img width="1552" height="566" alt="largest_errors" src="https://github.com/user-attachments/assets/960a2ce2-ae39-4846-b9ee-eda83a1052ce" />
 
 The most difficult images for the network are those with faint, incomplete or poorly defined Einstein rings. Images with weak source brightness, blurred arcs or only small visible portions of the ring make it difficult to identify the lensing features and estimate the Einstein radius accurately.
 
@@ -134,7 +136,7 @@ The already trained reference ResNet was applied to this dataset without retrain
 
 ### 6.1 Predicted versus True Parameters
 
-![Comparison of prediction errors between original and realistic test sets](plots/realistic_test_errors.png)
+<img width="846" height="605" alt="realistic_test_predictions" src="https://github.com/user-attachments/assets/e2b55147-eaeb-4cef-976f-eaa50dc846b4" />
 
 ### 6.2Comparison of RMS Errors
 
