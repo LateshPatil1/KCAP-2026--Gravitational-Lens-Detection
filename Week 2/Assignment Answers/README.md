@@ -21,7 +21,8 @@ Each image is associated with seven target parameters:
 
 The image arrays have the shape \((N, 1, 96, 96)\), while the corresponding label arrays have the shape \((N, 7)\), where \(N\) is the number of images in the respective dataset.
 
-![Distribution of the seven training labels](plots/label_distributions.png)
+
+<img width="1247" height="182" alt="label_distributions" src="https://github.com/user-attachments/assets/b02cef31-8fb0-4dbc-964c-bd7988b912d7" />
 
 For einstein ring = 3 arcsec Prediction will be incorrect because we have trained the network for Einstein radius of ramge 0.6 to 2 arcsec so the value it predicted can be biased towards the range it is trained on.
 
